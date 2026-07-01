@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://mindtraackbackend.app.zeeshan-abbas.tech/api";
+const API_BASE_URL = "https://mind-track-wgn1.vercel.app/api";
 
 export function getApiOrigin() {
   return API_BASE_URL.replace(/\/api\/?$/, "");
