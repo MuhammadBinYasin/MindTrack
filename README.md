@@ -2,8 +2,6 @@
 
 **MindTrack** is a full-stack mental health care web application. It connects **clients** with **verified psychiatrists (professionals)**, supports **daily mood surveys (DMS)**, **goals/tasks**, **medications**, **clinical-style reports**, **secure chat**, **appointments with payment receipt workflows**, and **admin/HR/employee** tooling for verification and operations.
 
----
-
 ## Table of contents
 
 1. [Tech stack](#tech-stack)
